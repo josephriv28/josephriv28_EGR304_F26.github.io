@@ -236,5 +236,18 @@ title: Component Selection
    
    **Rationale:** The AlloverPower adapter was selected for its 9V DC output and 3A current capacity, providing sufficient power for the LM7805 regulator with additional capacity available. Unlike the two 1A alternatives, its 3A rating exceeds the regulator's nominal 1.5A output-current rating, making it the preferred option for RadioLink's power requirements.
 
+   
+## Final Major Component Summary
+
+The following table summarizes the major components selected for the final individual subsystem. These components were chosen based on their functionality, compatibility with the PIC18F57Q43 Curiosity Nano, and ability to meet the electrical requirements of the design. Due to the fact that this board was only able to function by not having any of the temperature sensor's section soldered onto the board, it will be the component left out for this summary table.
+
+| Component | Selected Part | Purpose |
+|---|---|---|
+| Microcontroller | PIC18F57Q43 Curiosity Nano | Controls the subsystem, processes temperature readings, and handles user inputs. |
+| Operational Amplifier | MCP6004 | Amplifies the temperature sensor signal before it reaches the microcontroller's ADC. |
+| Voltage Regulator | LM7805 | Converts the 9V input supply into a regulated 5V output for the circuit. |
+| Power Supply | 9V DC, 3A Adapter | Provides the primary power source for the individual subsystem. |
+
+
 
 
