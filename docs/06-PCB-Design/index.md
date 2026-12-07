@@ -9,7 +9,17 @@ The design includes a PIC18F57Q43 Curiosity Nano microcontroller, MCP9700A tempe
 
 This page also includes pictures of the raw PCB both before population, and after soldering and testing for the final presentation. 
 
-## Front PCB Layout
+## PCB Before Population
+
+![Final PCB Front View](IMG_0357.HEIC)
+
+![Final PCB Back View](ABFDA5EE-BB98-4877-B9C3-5CCA0AD76603.png)
+
+## PCB After Soldering & Testing
+
+
+
+## Front KiCad PCB Layout
 
 The front side of the PCB contains the component placement and copper routing for the individual subsystem.
 
@@ -17,7 +27,7 @@ The front side of the PCB contains the component placement and copper routing fo
 
 [Download Front PCB Layout (PDF)](Front_PCB.pdf)
 
-## Back PCB Layout
+## Back KiCad PCB Layout
 
 The back side of the PCB contains the bottom copper layer and additional routing required to complete the electrical connections.
 
