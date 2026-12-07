@@ -82,6 +82,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#final-major-component-summary" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -561,6 +566,17 @@
       
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Component Selection
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -570,6 +586,32 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#final-major-component-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Major Component Summary
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -938,6 +980,23 @@
   
   
   
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#final-major-component-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Major Component Summary
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1340,6 +1399,39 @@
 </table>
 <p><strong>Choice:</strong> Option 1: AlloverPower 9V 3A Power Adapter</p>
 <p><strong>Rationale:</strong> The AlloverPower adapter was selected for its 9V DC output and 3A current capacity, providing sufficient power for the LM7805 regulator with additional capacity available. Unlike the two 1A alternatives, its 3A rating exceeds the regulator's nominal 1.5A output-current rating, making it the preferred option for RadioLink's power requirements.</p>
+<h2 id="final-major-component-summary">Final Major Component Summary</h2>
+<p>The following table summarizes the major components selected for the final individual subsystem. These components were chosen based on their functionality, compatibility with the PIC18F57Q43 Curiosity Nano, and ability to meet the electrical requirements of the design. Due to the fact that this board was only able to function by not having any of the temperature sensor's section soldered onto the board, it will be the component left out for this summary table.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Selected Part</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microcontroller</td>
+<td>PIC18F57Q43 Curiosity Nano</td>
+<td>Controls the subsystem, processes temperature readings, and handles user inputs.</td>
+</tr>
+<tr>
+<td>Operational Amplifier</td>
+<td>MCP6004</td>
+<td>Amplifies the temperature sensor signal before it reaches the microcontroller's ADC.</td>
+</tr>
+<tr>
+<td>Voltage Regulator</td>
+<td>LM7805</td>
+<td>Converts the 9V input supply into a regulated 5V output for the circuit.</td>
+</tr>
+<tr>
+<td>Power Supply</td>
+<td>9V DC, 3A Adapter</td>
+<td>Provides the primary power source for the individual subsystem.</td>
+</tr>
+</tbody>
+</table>
 
 
 
