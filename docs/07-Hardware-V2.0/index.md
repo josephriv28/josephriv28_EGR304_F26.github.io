@@ -1,1 +1,4 @@
 
+# Hardware V2.0 & Potential Improvements
+
+With the many adjustments that have been made to the final PCB before demonstration, there are evident changes that should be done for a future version of this individual subsystem. One of the biggest adjustments would be cutting down the amount of capacitors used for this board, and potentially limiting the amount of buttons to either one or two, especially with the original intention of this subsystem being not only for sensing temperature, but for user input. The two buttons would be a devoted test button, as well as an input button that allows all four subsystems to interact with each other, which the same type of button that was used for the final demonstration. Spacing out some of the components could also prevent potential issues that cannot be easily identified through continuity tests, or other standard methods of testing for circuit problems.  
