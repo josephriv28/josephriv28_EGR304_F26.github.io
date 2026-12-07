@@ -11,13 +11,15 @@ This page also includes pictures of the raw PCB both before population, and afte
 
 ## PCB Before Population
 
-![Final PCB Front View](IMG_0357.HEIC)
+![PCB Documentation Screenshot](Screenshot%202026-12-07%20160745.png)
 
 ![Final PCB Back View](ABFDA5EE-BB98-4877-B9C3-5CCA0AD76603.png)
 
 ## PCB After Soldering & Testing
 
+![PCB Documentation Screenshot](Screenshot%202026-12-07%20160936.png)
 
+![PCB Documentation Screenshot](Screenshot%202026-12-07%20160944.png)
 
 ## Front KiCad PCB Layout
 
