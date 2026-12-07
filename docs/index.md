@@ -28,9 +28,10 @@ For additional information regarding the project's objectives, requirements, and
 
 ### My Contribution
 
-My subsystem incorporates a PIC18F57Q43 Curiosity Nano microcontroller, MCP9700A temperature sensor, and MCP6004 non-inverting operational amplifier for temperature signal processing. Six navigation buttons, a test button, and a red LED provide user interaction and additional functionality or device troubleshooting.
+This subsystem incorporates a PIC18F57Q43 Curiosity Nano microcontroller, which serves as the primary controller for user inputs and inter-board interaction. The original design included six navigation buttons, an MCP9700A temperature sensor, and an MCP6004 operational amplifier for temperature signal processing. However, the final design shifted away from temperature sensing and focused on a dedicated communication button. This button allows the individual subsystem to interact with all four boards within the team while also providing a way to test the red LED indicator. This functionality allows the microcontroller to respond to user input, support communication between subsystems, and provide visual feedback through an LED.
 
-An LM7805 voltage regulator converts the subsystem's 9 V DC input into a regulated 5 V supply. Communication with other subsystems occurs through UART, with a common ground shared between the team's boards.
+An LM7805 voltage regulator converts the subsystem's 9 V DC input into a regulated 5 V supply. Each subsystem maintains its own voltage regulation while sharing a common ground with the other team boards. The coordination connector provides the necessary digital I/O connections for interaction between the four subsystems.
+
 
 Readers can explore the following sections for additional technical information:
 
