@@ -5,9 +5,9 @@
 
 This page documents the initial printed circuit board (PCB) design developed for my individual subsystem of the RadioLink project for EGR 304, Team 105. The PCB was designed using KiCad 10 and incorporates the necessary circuitry for temperature monitoring, user input, power regulation, and communication with the other subsystems.
 
-The design includes a PIC18F57Q43 Curiosity Nano microcontroller, MCP9700A temperature sensor, MCP6004 operational amplifier, LM7805 voltage regulator, pushbuttons, and a ribbon cable connector. The PCB layout was developed with consideration for component placement, routing, electrical connectivity, and manufacturing requirements.
+The KiCad design includes a PIC18F57Q43 Curiosity Nano microcontroller, MCP9700A temperature sensor, MCP6004 operational amplifier, LM7805 voltage regulator, pushbuttons, and a ribbon cable connector. The PCB layout was developed with consideration for component placement, routing, electrical connectivity, and manufacturing requirements.
 
-This page also includes pictures of the raw PCB both before population, and after soldering and testing for the final presentation. 
+This page also includes pictures of the raw PCB both before population, and after soldering and testing for the final presentation. It's important to note that in the raw PCB, not all of the initial major components have been utilized for the current design. 
 
 ## PCB Before Population
 
