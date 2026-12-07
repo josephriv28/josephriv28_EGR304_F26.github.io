@@ -83,7 +83,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#final-major-component-summary" class="md-skip">
+        <a href="#overview" class="md-skip">
           Skip to content
         </a>
       
@@ -565,6 +565,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -592,6 +594,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -980,6 +984,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -1019,8 +1025,8 @@
   
 
 
-  <h1>Component Selection</h1>
-
+<h1 id="overview">Overview</h1>
+<p>This section goes over all of the components that have been selected for this subsystem. For documentation purposes, this will include the research and component selections made for the board's initial purpose. At the bottom of the document, a summary table is provided to showcase the final major components that have been selected and used for the final design (not including pushbuttons, resistors, or other small components). </p>
 <p><strong>Temperature Sensor</strong></p>
 <ol>
 <li>
@@ -1400,7 +1406,7 @@
 <p><strong>Choice:</strong> Option 1: AlloverPower 9V 3A Power Adapter</p>
 <p><strong>Rationale:</strong> The AlloverPower adapter was selected for its 9V DC output and 3A current capacity, providing sufficient power for the LM7805 regulator with additional capacity available. Unlike the two 1A alternatives, its 3A rating exceeds the regulator's nominal 1.5A output-current rating, making it the preferred option for RadioLink's power requirements.</p>
 <h2 id="final-major-component-summary">Final Major Component Summary</h2>
-<p>The following table summarizes the major components selected for the final individual subsystem. These components were chosen based on their functionality, compatibility with the PIC18F57Q43 Curiosity Nano, and ability to meet the electrical requirements of the design. Due to the fact that this board was only able to function by not having any of the temperature sensor's section soldered onto the board, it will be the component left out for this summary table.</p>
+<p>The following table summarizes the major components selected for the final individual subsystem. These components were chosen based on their functionality, compatibility with the PIC18F57Q43 Curiosity Nano, and ability to meet the electrical requirements of the design. </p>
 <table>
 <thead>
 <tr>
@@ -1414,11 +1420,6 @@
 <td>Microcontroller</td>
 <td>PIC18F57Q43 Curiosity Nano</td>
 <td>Controls the subsystem, processes temperature readings, and handles user inputs.</td>
-</tr>
-<tr>
-<td>Operational Amplifier</td>
-<td>MCP6004</td>
-<td>Amplifies the temperature sensor signal before it reaches the microcontroller's ADC.</td>
 </tr>
 <tr>
 <td>Voltage Regulator</td>
