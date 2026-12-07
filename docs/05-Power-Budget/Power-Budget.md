@@ -3,7 +3,7 @@ title: Power Budget
 ---
 
 ## Overview
-The Power Budget was developed to evaluate the electrical requirements of my individual RadioLink subsystem and ensure that the selected power source and voltage regulator can reliably supply its components. This involved calculating the current consumption of the MCP9700A temperature sensor, MCP6004 operational amplifier, and PIC18F57Q43 Curiosity Nano, while accounting for a 25% safety margin. The budget also evaluates the LM7805 voltage regulator and the selected 9V DC power adapter to determine whether sufficient power is available for subsystem operation.
+The Power Budget was developed to evaluate the electrical requirements of my initial individual RadioLink subsystem and ensure that the selected power source and voltage regulator can reliably supply its components. This involved calculating the current consumption of the MCP9700A temperature sensor, MCP6004 operational amplifier, and PIC18F57Q43 Curiosity Nano, while accounting for a 25% safety margin. The budget also evaluates the LM7805 voltage regulator and the selected 9V DC power adapter to determine whether sufficient power is available for subsystem operation.
 
 
 ![budget1](Screenshot%202026-10-26%20013847.png){style width:"350" height:"300;"}
