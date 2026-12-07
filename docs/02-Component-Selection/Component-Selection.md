@@ -2,6 +2,10 @@
 title: Component Selection
 ---
 
+# Overview
+
+This section goes over all of the components that have been selected for this subsystem. For documentation purposes, this will include the research and component selections made for the board's initial purpose. At the bottom of the document, a summary table is provided to showcase the final major components that have been selected and used for the final design (not including pushbuttons, resistors, or other small components). 
+
 
 **Temperature Sensor**
 
@@ -239,12 +243,11 @@ title: Component Selection
    
 ## Final Major Component Summary
 
-The following table summarizes the major components selected for the final individual subsystem. These components were chosen based on their functionality, compatibility with the PIC18F57Q43 Curiosity Nano, and ability to meet the electrical requirements of the design. Due to the fact that this board was only able to function by not having any of the temperature sensor's section soldered onto the board, it will be the component left out for this summary table.
+The following table summarizes the major components selected for the final individual subsystem. These components were chosen based on their functionality, compatibility with the PIC18F57Q43 Curiosity Nano, and ability to meet the electrical requirements of the design. 
 
 | Component | Selected Part | Purpose |
 |---|---|---|
 | Microcontroller | PIC18F57Q43 Curiosity Nano | Controls the subsystem, processes temperature readings, and handles user inputs. |
-| Operational Amplifier | MCP6004 | Amplifies the temperature sensor signal before it reaches the microcontroller's ADC. |
 | Voltage Regulator | LM7805 | Converts the 9V input supply into a regulated 5V output for the circuit. |
 | Power Supply | 9V DC, 3A Adapter | Provides the primary power source for the individual subsystem. |
 
