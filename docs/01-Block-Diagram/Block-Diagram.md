@@ -18,5 +18,5 @@ Communication with the rest of the team occurs through the coordination connecto
 ## Individual Block Diagram 
 
 
-![Block Diagram Screenshot](Rivera%20Block%20Diagram.drawio%20(1).png)
+![Final Individual Block Diagram](Final%20Individual%20Block%20Diagram.drawio.png)
 
