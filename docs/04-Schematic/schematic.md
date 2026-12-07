@@ -14,6 +14,9 @@ Each resistor and capacitor value is also listed with their wattage and voltage 
 **Figure 1:** Subsystem schematic for function buttons and temperature sensor.
 
 
-## Resouces
+## Resources
 
-The schematic as a PDF download is available [*here*](Final_Individual_Subsystem_December.pdf), and the Zip folder of the project [*here*](Individual Subsystem.zip).
+The final schematic is available as a downloadable PDF, along with the complete project ZIP file.
+
+- [Download Final Individual Subsystem Schematic (PDF)](Final%20Individual%20Subsystem%20December.pdf)
+- [Download Individual Subsystem Project (ZIP)](Individual_Subsystem.zip)
