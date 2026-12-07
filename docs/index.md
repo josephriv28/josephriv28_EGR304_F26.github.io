@@ -35,13 +35,18 @@ An LM7805 voltage regulator converts the subsystem's 9 V DC input into a regulat
 
 Readers can explore the following sections for additional technical information:
 
+> **Block Diagram:** Component layout, power distribution, and signal connections.
 
->**Block Diagram:** Component layout, power distribution, and signal connections.
+> **Component Selection:** Major component comparisons and selection rationale.
 
->**Component Selection:** Component comparisons and selection rationale.
+> **Bill of Materials (BOM):** Required components, quantities, and costs.
 
->**Bill of Materials (BOM):** Required components, quantities, and costs.
+> **Electrical Schematic:** Detailed electrical connections and circuitry.
 
->**Electrical Schematic:** Detailed electrical connections and circuitry.
+> **Power Budget:** Current consumption and power requirements.
 
->**Power Budget:** Current consumption and power requirements.
+> **PCB Design:** Final PCB layout, routing, and board documentation.
+
+> **Hardware V2.0:** Proposed improvements and recommendations for a future hardware revision.
+
+> **Resources:** Final project files, PCB images, schematics, and additional downloadable materials.
