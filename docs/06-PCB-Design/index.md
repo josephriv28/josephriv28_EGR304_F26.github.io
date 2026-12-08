@@ -41,7 +41,7 @@ The back side of the PCB contains the bottom copper layer and additional routing
 
 The complete KiCad project, including the schematic, PCB layout, and supporting custom libraries, is provided below.
 
-[Download Complete KiCad Project (ZIP)](Rivera_Radiolink_Individual_Subsystem.zip)
+[Download Final Individual Subsystem (ZIP)](Final%20Individual%20Subsystem.zip)
 
 ## Gerber Manufacturing Files
 
