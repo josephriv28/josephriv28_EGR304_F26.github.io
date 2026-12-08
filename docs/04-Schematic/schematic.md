@@ -19,4 +19,4 @@ Each resistor and capacitor value is also listed with their wattage and voltage 
 The final schematic is available as a downloadable PDF, along with the complete project ZIP file.
 
 - [Download Final Individual Subsystem Schematic (PDF)](Final%20Individual%20Subsystem%20December.pdf)
-- [Download Individual Subsystem Project (ZIP)](Individual_Subsystem.zip)
+- [Download Final Individual Subsystem (ZIP)](Final%20Individual%20Subsystem.zip)
